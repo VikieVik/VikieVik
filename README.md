@@ -30,28 +30,6 @@ I Eat, sleep, and breathe Startup
 
 
 
-### Tech I use
 
-![VSCode](https://img.shields.io/static/v1?label=VSCode&message=1.48-insider&style=for-the-badge&color=1FC0A7&logo=visual-studio)
-![Github](https://img.shields.io/static/v1?label=GitHub&message=Eventyret&color=181717&style=for-the-badge&logo=github)
-![Google Cloud](https://img.shields.io/static/v1?label=GoogleCloud&message=🚀&color=4285F4&style=for-the-badge&logo=google)
-![Docker](https://img.shields.io/static/v1?label=Docker&message=🐳&color=4285F4&style=for-the-badge&logo=docker)
-![Firebase](https://img.shields.io/static/v1?label=Firebase&style=for-the-badge&message=7.16.0&color=FFCA28&logo=firebase)
 
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=VikieVik&count_private=true&show_icons=true&hide_title=true&theme=cobalt" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VikieVik&layout=compact&theme=cobalt" />
-</p>
 
-<hr>
-<p align="center">
-  <i>Let's connect and chat! Open to anyone on Earth under the Sun and Moon.</i>
-
-  <p align="center">
-    <a href="https://twitter.com/dr_viktor_doom" alt="Twitter" target="_blank"><img src="https://github.com/VikieVik/VikieVik/blob/main/assets/twitter.png"></a>
-    <a href="https://www.linkedin.com/in/vikas-singh-5ab6a113b/" alt="Linkedin" target="_blank"><img src="https://github.com/VikieVik/VikieVik/blob/main/assets/linkedin.png"></a>
-    <a href="https://github.com/VikieVik" alt="GitHub" target="_blank"><img src="https://github.com/VikieVik/VikieVik/blob/main/assets/github.png"></a>
-
-  </p>
-  
-</p>
